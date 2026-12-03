@@ -1,0 +1,3185 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "l1_q001",
+      "category": "electronics",
+      "difficulty": 1,
+      "prompt": "¿Qué componente almacena carga eléctrica temporalmente?",
+      "options": [
+        {
+          "id": "l1_q001_wrong_b",
+          "text": "Diodo"
+        },
+        {
+          "id": "l1_q001_wrong_a",
+          "text": "Resistencia"
+        },
+        {
+          "id": "l1_q001_correct",
+          "text": "Capacitor"
+        }
+      ],
+      "correct_option_id": "l1_q001_correct",
+      "explanation": "El capacitor almacena energía en un campo eléctrico.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q002",
+      "category": "electronics",
+      "difficulty": 1,
+      "prompt": "¿Qué magnitud se mide en voltios?",
+      "options": [
+        {
+          "id": "l1_q002_correct",
+          "text": "Diferencia de potencial"
+        },
+        {
+          "id": "l1_q002_wrong_a",
+          "text": "Resistencia"
+        },
+        {
+          "id": "l1_q002_wrong_b",
+          "text": "Potencia mecánica"
+        }
+      ],
+      "correct_option_id": "l1_q002_correct",
+      "explanation": "El voltio es la unidad de diferencia de potencial eléctrico.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q003",
+      "category": "electronics",
+      "difficulty": 1,
+      "prompt": "¿Qué instrumento mide voltaje y continuidad?",
+      "options": [
+        {
+          "id": "l1_q003_wrong_a",
+          "text": "Osciloscopio de audio únicamente"
+        },
+        {
+          "id": "l1_q003_correct",
+          "text": "Multímetro"
+        },
+        {
+          "id": "l1_q003_wrong_b",
+          "text": "Termómetro"
+        }
+      ],
+      "correct_option_id": "l1_q003_correct",
+      "explanation": "Un multímetro permite medir tensión y comprobar continuidad.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q004",
+      "category": "electronics",
+      "difficulty": 1,
+      "prompt": "¿Qué función cumple una resistencia en un circuito?",
+      "options": [
+        {
+          "id": "l1_q004_wrong_b",
+          "text": "Convertir corriente alterna en datos"
+        },
+        {
+          "id": "l1_q004_wrong_a",
+          "text": "Almacenar archivos"
+        },
+        {
+          "id": "l1_q004_correct",
+          "text": "Limitar la corriente"
+        }
+      ],
+      "correct_option_id": "l1_q004_correct",
+      "explanation": "La resistencia limita la corriente según la ley de Ohm.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q005",
+      "category": "electronics",
+      "difficulty": 2,
+      "prompt": "¿Qué componente permite el paso de corriente principalmente en un sentido?",
+      "options": [
+        {
+          "id": "l1_q005_correct",
+          "text": "Diodo"
+        },
+        {
+          "id": "l1_q005_wrong_a",
+          "text": "Capacitor"
+        },
+        {
+          "id": "l1_q005_wrong_b",
+          "text": "Fusible rearmable"
+        }
+      ],
+      "correct_option_id": "l1_q005_correct",
+      "explanation": "El diodo conduce preferentemente en una dirección.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q006",
+      "category": "electronics",
+      "difficulty": 2,
+      "prompt": "¿Qué protección se funde si la corriente supera su valor nominal?",
+      "options": [
+        {
+          "id": "l1_q006_wrong_a",
+          "text": "LED"
+        },
+        {
+          "id": "l1_q006_correct",
+          "text": "Fusible"
+        },
+        {
+          "id": "l1_q006_wrong_b",
+          "text": "Potenciómetro"
+        }
+      ],
+      "correct_option_id": "l1_q006_correct",
+      "explanation": "El elemento del fusible se abre ante una sobrecorriente suficiente.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q007",
+      "category": "electronics",
+      "difficulty": 2,
+      "prompt": "En un circuito en serie, ¿qué magnitud es igual en todos sus componentes?",
+      "options": [
+        {
+          "id": "l1_q007_wrong_b",
+          "text": "La resistencia"
+        },
+        {
+          "id": "l1_q007_wrong_a",
+          "text": "El voltaje"
+        },
+        {
+          "id": "l1_q007_correct",
+          "text": "La corriente"
+        }
+      ],
+      "correct_option_id": "l1_q007_correct",
+      "explanation": "La misma corriente atraviesa cada elemento conectado en serie.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q008",
+      "category": "electronics",
+      "difficulty": 2,
+      "prompt": "¿Qué relación expresa la ley de Ohm?",
+      "options": [
+        {
+          "id": "l1_q008_correct",
+          "text": "V = I × R"
+        },
+        {
+          "id": "l1_q008_wrong_a",
+          "text": "P = m × g"
+        },
+        {
+          "id": "l1_q008_wrong_b",
+          "text": "f = v × t"
+        }
+      ],
+      "correct_option_id": "l1_q008_correct",
+      "explanation": "La tensión es el producto de corriente por resistencia.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q009",
+      "category": "hardware",
+      "difficulty": 1,
+      "prompt": "¿Qué componente ejecuta instrucciones de un programa?",
+      "options": [
+        {
+          "id": "l1_q009_wrong_a",
+          "text": "SSD"
+        },
+        {
+          "id": "l1_q009_correct",
+          "text": "CPU"
+        },
+        {
+          "id": "l1_q009_wrong_b",
+          "text": "Fuente de alimentación"
+        }
+      ],
+      "correct_option_id": "l1_q009_correct",
+      "explanation": "La CPU interpreta y ejecuta instrucciones.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q010",
+      "category": "hardware",
+      "difficulty": 1,
+      "prompt": "¿Qué memoria pierde su contenido al apagar el equipo?",
+      "options": [
+        {
+          "id": "l1_q010_wrong_b",
+          "text": "ROM"
+        },
+        {
+          "id": "l1_q010_wrong_a",
+          "text": "SSD"
+        },
+        {
+          "id": "l1_q010_correct",
+          "text": "RAM"
+        }
+      ],
+      "correct_option_id": "l1_q010_correct",
+      "explanation": "La RAM es memoria volátil y requiere alimentación.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q011",
+      "category": "hardware",
+      "difficulty": 1,
+      "prompt": "¿Qué dispositivo conserva archivos sin energía?",
+      "options": [
+        {
+          "id": "l1_q011_correct",
+          "text": "SSD"
+        },
+        {
+          "id": "l1_q011_wrong_a",
+          "text": "Memoria caché L1"
+        },
+        {
+          "id": "l1_q011_wrong_b",
+          "text": "Registro de CPU"
+        }
+      ],
+      "correct_option_id": "l1_q011_correct",
+      "explanation": "El SSD usa memoria no volátil para conservar datos.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q012",
+      "category": "hardware",
+      "difficulty": 1,
+      "prompt": "¿Qué componente distribuye energía eléctrica a las piezas de una PC?",
+      "options": [
+        {
+          "id": "l1_q012_wrong_a",
+          "text": "Tarjeta de red"
+        },
+        {
+          "id": "l1_q012_correct",
+          "text": "Fuente de alimentación"
+        },
+        {
+          "id": "l1_q012_wrong_b",
+          "text": "Disipador"
+        }
+      ],
+      "correct_option_id": "l1_q012_correct",
+      "explanation": "La fuente convierte la entrada y entrega rieles de alimentación al equipo.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q013",
+      "category": "hardware",
+      "difficulty": 2,
+      "prompt": "¿Para qué sirve un disipador en el procesador?",
+      "options": [
+        {
+          "id": "l1_q013_wrong_b",
+          "text": "Cifrar el disco"
+        },
+        {
+          "id": "l1_q013_wrong_a",
+          "text": "Aumentar la memoria RAM"
+        },
+        {
+          "id": "l1_q013_correct",
+          "text": "Transferir calor al aire"
+        }
+      ],
+      "correct_option_id": "l1_q013_correct",
+      "explanation": "El disipador evacua calor para mantener una temperatura segura.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q014",
+      "category": "hardware",
+      "difficulty": 2,
+      "prompt": "¿Qué interfaz suele conectar una tarjeta gráfica de escritorio?",
+      "options": [
+        {
+          "id": "l1_q014_correct",
+          "text": "PCI Express"
+        },
+        {
+          "id": "l1_q014_wrong_a",
+          "text": "RJ-11"
+        },
+        {
+          "id": "l1_q014_wrong_b",
+          "text": "SATA de datos únicamente"
+        }
+      ],
+      "correct_option_id": "l1_q014_correct",
+      "explanation": "PCI Express es la interfaz de expansión habitual para GPU.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q015",
+      "category": "hardware",
+      "difficulty": 2,
+      "prompt": "¿Qué describe la capacidad de una batería expresada en Wh?",
+      "options": [
+        {
+          "id": "l1_q015_wrong_a",
+          "text": "Frecuencia de actualización"
+        },
+        {
+          "id": "l1_q015_correct",
+          "text": "Energía que puede suministrar"
+        },
+        {
+          "id": "l1_q015_wrong_b",
+          "text": "Velocidad de red"
+        }
+      ],
+      "correct_option_id": "l1_q015_correct",
+      "explanation": "Los watt-hora expresan energía almacenada o entregable.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q016",
+      "category": "operating_systems",
+      "difficulty": 1,
+      "prompt": "¿Qué programa administra procesos, memoria y dispositivos?",
+      "options": [
+        {
+          "id": "l1_q016_wrong_b",
+          "text": "Navegador web"
+        },
+        {
+          "id": "l1_q016_wrong_a",
+          "text": "Compilador únicamente"
+        },
+        {
+          "id": "l1_q016_correct",
+          "text": "Sistema operativo"
+        }
+      ],
+      "correct_option_id": "l1_q016_correct",
+      "explanation": "El sistema operativo coordina recursos y ofrece servicios a las aplicaciones.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q017",
+      "category": "operating_systems",
+      "difficulty": 1,
+      "prompt": "¿Qué es un archivo ejecutable?",
+      "options": [
+        {
+          "id": "l1_q017_correct",
+          "text": "Un archivo que contiene instrucciones ejecutables"
+        },
+        {
+          "id": "l1_q017_wrong_a",
+          "text": "Una carpeta de respaldo"
+        },
+        {
+          "id": "l1_q017_wrong_b",
+          "text": "Una conexión física"
+        }
+      ],
+      "correct_option_id": "l1_q017_correct",
+      "explanation": "Un ejecutable contiene código que el sistema puede iniciar.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q018",
+      "category": "operating_systems",
+      "difficulty": 2,
+      "prompt": "¿Qué función tiene un controlador de dispositivo?",
+      "options": [
+        {
+          "id": "l1_q018_wrong_a",
+          "text": "Aumentar la resolución de cualquier imagen"
+        },
+        {
+          "id": "l1_q018_correct",
+          "text": "Permitir que el sistema operativo use el hardware"
+        },
+        {
+          "id": "l1_q018_wrong_b",
+          "text": "Reemplazar la CPU"
+        }
+      ],
+      "correct_option_id": "l1_q018_correct",
+      "explanation": "El controlador adapta la comunicación entre el sistema y el dispositivo.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q019",
+      "category": "operating_systems",
+      "difficulty": 2,
+      "prompt": "¿Qué representa una cuenta con permisos de administrador?",
+      "options": [
+        {
+          "id": "l1_q019_wrong_b",
+          "text": "Una cuenta que solo puede leer archivos"
+        },
+        {
+          "id": "l1_q019_wrong_a",
+          "text": "Una cuenta sin contraseña por definición"
+        },
+        {
+          "id": "l1_q019_correct",
+          "text": "Una cuenta autorizada para cambiar la configuración del sistema"
+        }
+      ],
+      "correct_option_id": "l1_q019_correct",
+      "explanation": "Los permisos administrativos permiten realizar cambios protegidos.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l1_q020",
+      "category": "operating_systems",
+      "difficulty": 3,
+      "prompt": "¿Por qué conviene instalar actualizaciones de seguridad?",
+      "options": [
+        {
+          "id": "l1_q020_correct",
+          "text": "Corrigen vulnerabilidades conocidas"
+        },
+        {
+          "id": "l1_q020_wrong_a",
+          "text": "Duplican automáticamente la RAM"
+        },
+        {
+          "id": "l1_q020_wrong_b",
+          "text": "Eliminan la necesidad de respaldos"
+        }
+      ],
+      "correct_option_id": "l1_q020_correct",
+      "explanation": "Las actualizaciones corrigen fallos explotables y mejoran la seguridad.",
+      "levels": [
+        1
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q001",
+      "category": "databases",
+      "difficulty": 1,
+      "prompt": "¿Qué identifica de forma única cada fila de una tabla?",
+      "options": [
+        {
+          "id": "l2_q001_correct",
+          "text": "Clave primaria"
+        },
+        {
+          "id": "l2_q001_wrong_a",
+          "text": "Clave foránea"
+        },
+        {
+          "id": "l2_q001_wrong_b",
+          "text": "Índice visual"
+        }
+      ],
+      "correct_option_id": "l2_q001_correct",
+      "explanation": "La clave primaria distingue de forma única cada registro.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q002",
+      "category": "databases",
+      "difficulty": 1,
+      "prompt": "¿Qué lenguaje se usa comúnmente para consultar bases relacionales?",
+      "options": [
+        {
+          "id": "l2_q002_wrong_a",
+          "text": "HTML"
+        },
+        {
+          "id": "l2_q002_correct",
+          "text": "SQL"
+        },
+        {
+          "id": "l2_q002_wrong_b",
+          "text": "CSS"
+        }
+      ],
+      "correct_option_id": "l2_q002_correct",
+      "explanation": "SQL permite definir, consultar y modificar datos relacionales.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q003",
+      "category": "databases",
+      "difficulty": 2,
+      "prompt": "¿Qué cláusula filtra filas en una consulta SQL?",
+      "options": [
+        {
+          "id": "l2_q003_wrong_b",
+          "text": "CREATE"
+        },
+        {
+          "id": "l2_q003_wrong_a",
+          "text": "ORDER BY"
+        },
+        {
+          "id": "l2_q003_correct",
+          "text": "WHERE"
+        }
+      ],
+      "correct_option_id": "l2_q003_correct",
+      "explanation": "WHERE aplica una condición para seleccionar filas.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q004",
+      "category": "databases",
+      "difficulty": 2,
+      "prompt": "¿Qué relación expresa una clave foránea?",
+      "options": [
+        {
+          "id": "l2_q004_correct",
+          "text": "Referencia a una clave de otra tabla"
+        },
+        {
+          "id": "l2_q004_wrong_a",
+          "text": "Copia cifrada de toda la base"
+        },
+        {
+          "id": "l2_q004_wrong_b",
+          "text": "Orden de almacenamiento físico"
+        }
+      ],
+      "correct_option_id": "l2_q004_correct",
+      "explanation": "La clave foránea enlaza registros relacionados entre tablas.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q005",
+      "category": "databases",
+      "difficulty": 2,
+      "prompt": "¿Qué propiedad ACID asegura que una transacción se completa toda o no se aplica?",
+      "options": [
+        {
+          "id": "l2_q005_wrong_a",
+          "text": "Aislamiento"
+        },
+        {
+          "id": "l2_q005_correct",
+          "text": "Atomicidad"
+        },
+        {
+          "id": "l2_q005_wrong_b",
+          "text": "Durabilidad"
+        }
+      ],
+      "correct_option_id": "l2_q005_correct",
+      "explanation": "Atomicidad evita que una transacción quede aplicada parcialmente.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q006",
+      "category": "databases",
+      "difficulty": 3,
+      "prompt": "¿Qué anomalía ayuda a reducir la normalización?",
+      "options": [
+        {
+          "id": "l2_q006_wrong_b",
+          "text": "Pérdida de paquetes de red"
+        },
+        {
+          "id": "l2_q006_wrong_a",
+          "text": "Cifrado del tráfico"
+        },
+        {
+          "id": "l2_q006_correct",
+          "text": "Duplicación y dependencias inconsistentes"
+        }
+      ],
+      "correct_option_id": "l2_q006_correct",
+      "explanation": "La normalización organiza datos para reducir redundancia y anomalías.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q007",
+      "category": "databases",
+      "difficulty": 3,
+      "prompt": "¿Qué operación combina filas relacionadas de dos tablas?",
+      "options": [
+        {
+          "id": "l2_q007_correct",
+          "text": "JOIN"
+        },
+        {
+          "id": "l2_q007_wrong_a",
+          "text": "DROP"
+        },
+        {
+          "id": "l2_q007_wrong_b",
+          "text": "TRUNCATE"
+        }
+      ],
+      "correct_option_id": "l2_q007_correct",
+      "explanation": "JOIN relaciona filas usando columnas coincidentes.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q008",
+      "category": "programming",
+      "difficulty": 1,
+      "prompt": "¿Qué estructura repite instrucciones mientras una condición sea verdadera?",
+      "options": [
+        {
+          "id": "l2_q008_wrong_a",
+          "text": "Constante"
+        },
+        {
+          "id": "l2_q008_correct",
+          "text": "Bucle"
+        },
+        {
+          "id": "l2_q008_wrong_b",
+          "text": "Comentario"
+        }
+      ],
+      "correct_option_id": "l2_q008_correct",
+      "explanation": "Un bucle ejecuta repetidamente su bloque según una condición.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q009",
+      "category": "programming",
+      "difficulty": 1,
+      "prompt": "¿Qué almacena una variable?",
+      "options": [
+        {
+          "id": "l2_q009_wrong_b",
+          "text": "Una instrucción de apagado"
+        },
+        {
+          "id": "l2_q009_wrong_a",
+          "text": "Un conector de red"
+        },
+        {
+          "id": "l2_q009_correct",
+          "text": "Un valor que un programa puede consultar o cambiar"
+        }
+      ],
+      "correct_option_id": "l2_q009_correct",
+      "explanation": "Una variable nombra un dato usado por el programa.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q010",
+      "category": "programming",
+      "difficulty": 2,
+      "prompt": "¿Qué devuelve una función con la instrucción return?",
+      "options": [
+        {
+          "id": "l2_q010_correct",
+          "text": "Un resultado al código que la llamó"
+        },
+        {
+          "id": "l2_q010_wrong_a",
+          "text": "Una tabla de base de datos"
+        },
+        {
+          "id": "l2_q010_wrong_b",
+          "text": "Una dirección MAC"
+        }
+      ],
+      "correct_option_id": "l2_q010_correct",
+      "explanation": "return entrega el valor de salida de una función.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q011",
+      "category": "programming",
+      "difficulty": 2,
+      "prompt": "¿Qué estructura permite escoger entre alternativas según una condición?",
+      "options": [
+        {
+          "id": "l2_q011_wrong_a",
+          "text": "Bucle infinito"
+        },
+        {
+          "id": "l2_q011_correct",
+          "text": "Condicional"
+        },
+        {
+          "id": "l2_q011_wrong_b",
+          "text": "Importación de recurso"
+        }
+      ],
+      "correct_option_id": "l2_q011_correct",
+      "explanation": "Una estructura condicional ejecuta ramas según una expresión booleana.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q012",
+      "category": "programming",
+      "difficulty": 3,
+      "prompt": "¿Qué característica distingue una lista enlazada de un arreglo contiguo?",
+      "options": [
+        {
+          "id": "l2_q012_wrong_b",
+          "text": "No permite insertar valores"
+        },
+        {
+          "id": "l2_q012_wrong_a",
+          "text": "Sus elementos siempre están ordenados"
+        },
+        {
+          "id": "l2_q012_correct",
+          "text": "Cada nodo almacena enlaces al siguiente elemento"
+        }
+      ],
+      "correct_option_id": "l2_q012_correct",
+      "explanation": "Los nodos de una lista se conectan mediante referencias.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q013",
+      "category": "servers",
+      "difficulty": 1,
+      "prompt": "¿Qué servicio suele ofrecer un servidor web?",
+      "options": [
+        {
+          "id": "l2_q013_correct",
+          "text": "Entregar contenido HTTP a clientes"
+        },
+        {
+          "id": "l2_q013_wrong_a",
+          "text": "Medir voltaje"
+        },
+        {
+          "id": "l2_q013_wrong_b",
+          "text": "Imprimir sin controlador"
+        }
+      ],
+      "correct_option_id": "l2_q013_correct",
+      "explanation": "Un servidor web responde solicitudes HTTP/HTTPS.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q014",
+      "category": "servers",
+      "difficulty": 2,
+      "prompt": "¿Qué dato ayuda a investigar un error de servicio?",
+      "options": [
+        {
+          "id": "l2_q014_wrong_a",
+          "text": "Color de la carcasa"
+        },
+        {
+          "id": "l2_q014_correct",
+          "text": "Registros de eventos"
+        },
+        {
+          "id": "l2_q014_wrong_b",
+          "text": "Resolución del escritorio"
+        }
+      ],
+      "correct_option_id": "l2_q014_correct",
+      "explanation": "Los registros documentan eventos y fallos del servicio.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q015",
+      "category": "servers",
+      "difficulty": 2,
+      "prompt": "¿Qué aporta una fuente redundante en un servidor?",
+      "options": [
+        {
+          "id": "l2_q015_wrong_b",
+          "text": "Evita cualquier ataque"
+        },
+        {
+          "id": "l2_q015_wrong_a",
+          "text": "Duplica la capacidad del disco"
+        },
+        {
+          "id": "l2_q015_correct",
+          "text": "Mantiene alimentación si una fuente falla"
+        }
+      ],
+      "correct_option_id": "l2_q015_correct",
+      "explanation": "La redundancia reduce el riesgo de interrupción por fallo de una fuente.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q016",
+      "category": "servers",
+      "difficulty": 3,
+      "prompt": "¿Por qué se supervisa la temperatura de un rack?",
+      "options": [
+        {
+          "id": "l2_q016_correct",
+          "text": "Para evitar sobrecalentamiento y fallas"
+        },
+        {
+          "id": "l2_q016_wrong_a",
+          "text": "Para mejorar el DNS"
+        },
+        {
+          "id": "l2_q016_wrong_b",
+          "text": "Para comprimir registros"
+        }
+      ],
+      "correct_option_id": "l2_q016_correct",
+      "explanation": "El monitoreo térmico ayuda a evitar daños y apagados por calor.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q017",
+      "category": "cybersecurity",
+      "difficulty": 1,
+      "prompt": "¿Qué caracteriza una contraseña robusta?",
+      "options": [
+        {
+          "id": "l2_q017_wrong_a",
+          "text": "Usa el nombre público del usuario"
+        },
+        {
+          "id": "l2_q017_correct",
+          "text": "Es larga y difícil de adivinar"
+        },
+        {
+          "id": "l2_q017_wrong_b",
+          "text": "Se comparte con el equipo"
+        }
+      ],
+      "correct_option_id": "l2_q017_correct",
+      "explanation": "Una contraseña larga y única reduce ataques de adivinación.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q018",
+      "category": "cybersecurity",
+      "difficulty": 2,
+      "prompt": "¿Qué práctica reduce el impacto de ransomware?",
+      "options": [
+        {
+          "id": "l2_q018_wrong_b",
+          "text": "Compartir permisos de administrador"
+        },
+        {
+          "id": "l2_q018_wrong_a",
+          "text": "Desactivar todas las actualizaciones"
+        },
+        {
+          "id": "l2_q018_correct",
+          "text": "Mantener respaldos aislados y probados"
+        }
+      ],
+      "correct_option_id": "l2_q018_correct",
+      "explanation": "Las copias aisladas permiten recuperar datos tras un cifrado malicioso.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q019",
+      "category": "cybersecurity",
+      "difficulty": 2,
+      "prompt": "¿Qué debes hacer ante un correo que solicita credenciales con urgencia?",
+      "options": [
+        {
+          "id": "l2_q019_correct",
+          "text": "Verificar el remitente por un canal confiable"
+        },
+        {
+          "id": "l2_q019_wrong_a",
+          "text": "Abrir todos sus adjuntos"
+        },
+        {
+          "id": "l2_q019_wrong_b",
+          "text": "Responder enviando la contraseña"
+        }
+      ],
+      "correct_option_id": "l2_q019_correct",
+      "explanation": "La verificación independiente ayuda a detectar phishing.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l2_q020",
+      "category": "cybersecurity",
+      "difficulty": 3,
+      "prompt": "¿Qué principio limita los permisos a lo estrictamente necesario?",
+      "options": [
+        {
+          "id": "l2_q020_wrong_a",
+          "text": "Disponibilidad absoluta"
+        },
+        {
+          "id": "l2_q020_correct",
+          "text": "Mínimo privilegio"
+        },
+        {
+          "id": "l2_q020_wrong_b",
+          "text": "Compresión sin pérdida"
+        }
+      ],
+      "correct_option_id": "l2_q020_correct",
+      "explanation": "El mínimo privilegio reduce el daño potencial de una cuenta comprometida.",
+      "levels": [
+        2,
+        8
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q001",
+      "category": "networking",
+      "difficulty": 1,
+      "prompt": "¿Qué dispositivo conecta redes IP distintas y reenvía paquetes?",
+      "options": [
+        {
+          "id": "l3_q001_wrong_a",
+          "text": "Switch de capa 2 únicamente"
+        },
+        {
+          "id": "l3_q001_correct",
+          "text": "Router"
+        },
+        {
+          "id": "l3_q001_wrong_b",
+          "text": "Punto de acceso sin enrutamiento"
+        }
+      ],
+      "correct_option_id": "l3_q001_correct",
+      "explanation": "El router reenvía tráfico entre redes según sus rutas.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q002",
+      "category": "networking",
+      "difficulty": 1,
+      "prompt": "¿Qué equipo conecta dispositivos dentro de una LAN cableada?",
+      "options": [
+        {
+          "id": "l3_q002_wrong_b",
+          "text": "Impresora de red"
+        },
+        {
+          "id": "l3_q002_wrong_a",
+          "text": "Módem de audio"
+        },
+        {
+          "id": "l3_q002_correct",
+          "text": "Switch"
+        }
+      ],
+      "correct_option_id": "l3_q002_correct",
+      "explanation": "El switch reenvía tramas entre puertos de una red local.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q003",
+      "category": "networking",
+      "difficulty": 2,
+      "prompt": "¿Qué servicio traduce nombres de dominio a registros como direcciones IP?",
+      "options": [
+        {
+          "id": "l3_q003_correct",
+          "text": "DNS"
+        },
+        {
+          "id": "l3_q003_wrong_a",
+          "text": "DHCP"
+        },
+        {
+          "id": "l3_q003_wrong_b",
+          "text": "NTP"
+        }
+      ],
+      "correct_option_id": "l3_q003_correct",
+      "explanation": "DNS resuelve nombres y otros registros publicados en la zona.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q004",
+      "category": "networking",
+      "difficulty": 2,
+      "prompt": "¿Qué servicio asigna automáticamente configuración IP a clientes?",
+      "options": [
+        {
+          "id": "l3_q004_wrong_a",
+          "text": "DNS"
+        },
+        {
+          "id": "l3_q004_correct",
+          "text": "DHCP"
+        },
+        {
+          "id": "l3_q004_wrong_b",
+          "text": "SSH"
+        }
+      ],
+      "correct_option_id": "l3_q004_correct",
+      "explanation": "DHCP entrega direcciones y parámetros de red a los clientes.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q005",
+      "category": "ip_addressing",
+      "difficulty": 1,
+      "prompt": "¿Cuál de estas direcciones pertenece al rango privado IPv4?",
+      "options": [
+        {
+          "id": "l3_q005_wrong_b",
+          "text": "203.0.113.10"
+        },
+        {
+          "id": "l3_q005_wrong_a",
+          "text": "8.8.8.8"
+        },
+        {
+          "id": "l3_q005_correct",
+          "text": "192.168.1.20"
+        }
+      ],
+      "correct_option_id": "l3_q005_correct",
+      "explanation": "192.168.0.0/16 está reservado para redes privadas.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q006",
+      "category": "ip_addressing",
+      "difficulty": 2,
+      "prompt": "¿Qué identifica el prefijo /24 en una dirección IPv4?",
+      "options": [
+        {
+          "id": "l3_q006_correct",
+          "text": "Los primeros 24 bits corresponden a la red"
+        },
+        {
+          "id": "l3_q006_wrong_a",
+          "text": "La dirección tiene 24 octetos"
+        },
+        {
+          "id": "l3_q006_wrong_b",
+          "text": "El equipo puede usar 24 routers"
+        }
+      ],
+      "correct_option_id": "l3_q006_correct",
+      "explanation": "/24 indica que 24 bits forman el prefijo de red.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q007",
+      "category": "ip_addressing",
+      "difficulty": 2,
+      "prompt": "¿Qué dirección se utiliza para probar la pila IP local IPv4?",
+      "options": [
+        {
+          "id": "l3_q007_wrong_a",
+          "text": "255.255.255.255"
+        },
+        {
+          "id": "l3_q007_correct",
+          "text": "127.0.0.1"
+        },
+        {
+          "id": "l3_q007_wrong_b",
+          "text": "0.0.0.0 como servidor universal"
+        }
+      ],
+      "correct_option_id": "l3_q007_correct",
+      "explanation": "127.0.0.1 es la dirección loopback de IPv4.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q008",
+      "category": "ip_addressing",
+      "difficulty": 3,
+      "prompt": "¿Qué permite una máscara de subred?",
+      "options": [
+        {
+          "id": "l3_q008_wrong_b",
+          "text": "Asignar nombres DNS"
+        },
+        {
+          "id": "l3_q008_wrong_a",
+          "text": "Cifrar cada paquete"
+        },
+        {
+          "id": "l3_q008_correct",
+          "text": "Separar la parte de red y la parte de host"
+        }
+      ],
+      "correct_option_id": "l3_q008_correct",
+      "explanation": "La máscara determina qué bits identifican la subred.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q009",
+      "category": "network_protocols",
+      "difficulty": 1,
+      "prompt": "¿Qué protocolo entrega páginas web sin cifrado de transporte?",
+      "options": [
+        {
+          "id": "l3_q009_correct",
+          "text": "HTTP"
+        },
+        {
+          "id": "l3_q009_wrong_a",
+          "text": "HTTPS"
+        },
+        {
+          "id": "l3_q009_wrong_b",
+          "text": "SFTP"
+        }
+      ],
+      "correct_option_id": "l3_q009_correct",
+      "explanation": "HTTP no cifra por sí mismo la conexión.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q010",
+      "category": "network_protocols",
+      "difficulty": 2,
+      "prompt": "¿Qué añade TLS al tráfico web HTTPS?",
+      "options": [
+        {
+          "id": "l3_q010_wrong_a",
+          "text": "Asignación de direcciones IP"
+        },
+        {
+          "id": "l3_q010_correct",
+          "text": "Cifrado e integridad del canal, con autenticación del servidor"
+        },
+        {
+          "id": "l3_q010_wrong_b",
+          "text": "Compresión obligatoria de imágenes"
+        }
+      ],
+      "correct_option_id": "l3_q010_correct",
+      "explanation": "TLS protege el canal y permite validar la identidad del servidor.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q011",
+      "category": "network_protocols",
+      "difficulty": 2,
+      "prompt": "¿Qué protocolo se usa para administración remota cifrada de equipos?",
+      "options": [
+        {
+          "id": "l3_q011_wrong_b",
+          "text": "TFTP"
+        },
+        {
+          "id": "l3_q011_wrong_a",
+          "text": "Telnet sin cifrado"
+        },
+        {
+          "id": "l3_q011_correct",
+          "text": "SSH"
+        }
+      ],
+      "correct_option_id": "l3_q011_correct",
+      "explanation": "SSH cifra la sesión y es habitual para administración remota.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q012",
+      "category": "network_protocols",
+      "difficulty": 3,
+      "prompt": "¿Qué protocolo de transporte ofrece entrega ordenada y control de conexión?",
+      "options": [
+        {
+          "id": "l3_q012_correct",
+          "text": "TCP"
+        },
+        {
+          "id": "l3_q012_wrong_a",
+          "text": "UDP"
+        },
+        {
+          "id": "l3_q012_wrong_b",
+          "text": "ARP"
+        }
+      ],
+      "correct_option_id": "l3_q012_correct",
+      "explanation": "TCP mantiene una conexión y controla orden y retransmisiones.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q013",
+      "category": "network_protocols",
+      "difficulty": 2,
+      "prompt": "¿Qué uso es apropiado para UDP?",
+      "options": [
+        {
+          "id": "l3_q013_wrong_a",
+          "text": "Transferencia bancaria que requiere entrega ordenada"
+        },
+        {
+          "id": "l3_q013_correct",
+          "text": "Transmisión en tiempo real que tolera alguna pérdida"
+        },
+        {
+          "id": "l3_q013_wrong_b",
+          "text": "Resolver nombres DNS exclusivamente"
+        }
+      ],
+      "correct_option_id": "l3_q013_correct",
+      "explanation": "UDP evita la conexión y puede ser útil cuando importa reducir latencia.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q014",
+      "category": "telecommunications",
+      "difficulty": 1,
+      "prompt": "¿Qué unidad expresa la frecuencia de una señal?",
+      "options": [
+        {
+          "id": "l3_q014_wrong_b",
+          "text": "Bytes por segundo"
+        },
+        {
+          "id": "l3_q014_wrong_a",
+          "text": "Voltios por metro"
+        },
+        {
+          "id": "l3_q014_correct",
+          "text": "Hertz"
+        }
+      ],
+      "correct_option_id": "l3_q014_correct",
+      "explanation": "El hertz equivale a un ciclo por segundo.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q015",
+      "category": "telecommunications",
+      "difficulty": 2,
+      "prompt": "¿Qué puede provocar interferencia entre redes Wi-Fi cercanas?",
+      "options": [
+        {
+          "id": "l3_q015_correct",
+          "text": "Canales superpuestos en la misma banda"
+        },
+        {
+          "id": "l3_q015_wrong_a",
+          "text": "Más memoria RAM en un cliente"
+        },
+        {
+          "id": "l3_q015_wrong_b",
+          "text": "Una máscara de subred más corta"
+        }
+      ],
+      "correct_option_id": "l3_q015_correct",
+      "explanation": "Canales superpuestos pueden aumentar contención e interferencia.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q016",
+      "category": "telecommunications",
+      "difficulty": 2,
+      "prompt": "¿Qué indica RSSI en un enlace inalámbrico?",
+      "options": [
+        {
+          "id": "l3_q016_wrong_a",
+          "text": "La velocidad del procesador"
+        },
+        {
+          "id": "l3_q016_correct",
+          "text": "Una estimación de la potencia recibida"
+        },
+        {
+          "id": "l3_q016_wrong_b",
+          "text": "La cantidad de dominios DNS"
+        }
+      ],
+      "correct_option_id": "l3_q016_correct",
+      "explanation": "RSSI representa la intensidad de señal recibida, según el dispositivo.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q017",
+      "category": "telecommunications",
+      "difficulty": 3,
+      "prompt": "¿Qué conviene hacer con una antena direccional para enlazar otro punto?",
+      "options": [
+        {
+          "id": "l3_q017_wrong_b",
+          "text": "Desconectar su puesta a tierra"
+        },
+        {
+          "id": "l3_q017_wrong_a",
+          "text": "Cubrirla con metal"
+        },
+        {
+          "id": "l3_q017_correct",
+          "text": "Orientarla hacia el punto remoto y ajustar la polarización"
+        }
+      ],
+      "correct_option_id": "l3_q017_correct",
+      "explanation": "La orientación y polarización influyen en la calidad del enlace.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q018",
+      "category": "networking",
+      "difficulty": 2,
+      "prompt": "¿Qué comando suele mostrar saltos de una ruta IP?",
+      "options": [
+        {
+          "id": "l3_q018_correct",
+          "text": "traceroute o tracert"
+        },
+        {
+          "id": "l3_q018_wrong_a",
+          "text": "format"
+        },
+        {
+          "id": "l3_q018_wrong_b",
+          "text": "chmod"
+        }
+      ],
+      "correct_option_id": "l3_q018_correct",
+      "explanation": "traceroute y tracert muestran los saltos observados hacia un destino.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q019",
+      "category": "networking",
+      "difficulty": 3,
+      "prompt": "¿Qué hace ARP en una LAN IPv4?",
+      "options": [
+        {
+          "id": "l3_q019_wrong_a",
+          "text": "Cifra solicitudes web"
+        },
+        {
+          "id": "l3_q019_correct",
+          "text": "Asocia una dirección IPv4 local con una dirección MAC"
+        },
+        {
+          "id": "l3_q019_wrong_b",
+          "text": "Asigna direcciones públicas"
+        }
+      ],
+      "correct_option_id": "l3_q019_correct",
+      "explanation": "ARP resuelve la dirección de enlace para un vecino IPv4 local.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l3_q020",
+      "category": "networking",
+      "difficulty": 3,
+      "prompt": "¿Qué función cumple una puerta de enlace predeterminada?",
+      "options": [
+        {
+          "id": "l3_q020_wrong_b",
+          "text": "Asigna el nombre del equipo"
+        },
+        {
+          "id": "l3_q020_wrong_a",
+          "text": "Reemplaza el servidor DNS"
+        },
+        {
+          "id": "l3_q020_correct",
+          "text": "Envía tráfico hacia redes que no son locales"
+        }
+      ],
+      "correct_option_id": "l3_q020_correct",
+      "explanation": "El host envía a su gateway el tráfico cuyo destino no está en su subred.",
+      "levels": [
+        3
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q001",
+      "category": "automation",
+      "difficulty": 1,
+      "prompt": "¿Qué dispositivo detecta una pieza sin tocarla?",
+      "options": [
+        {
+          "id": "l4_q001_wrong_b",
+          "text": "Contactor de salida"
+        },
+        {
+          "id": "l4_q001_wrong_a",
+          "text": "Actuador lineal"
+        },
+        {
+          "id": "l4_q001_correct",
+          "text": "Sensor de proximidad"
+        }
+      ],
+      "correct_option_id": "l4_q001_correct",
+      "explanation": "Un sensor de proximidad detecta objetos dentro de su alcance.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q002",
+      "category": "automation",
+      "difficulty": 1,
+      "prompt": "¿Qué componente ejecuta una acción física en un sistema automatizado?",
+      "options": [
+        {
+          "id": "l4_q002_correct",
+          "text": "Actuador"
+        },
+        {
+          "id": "l4_q002_wrong_a",
+          "text": "Sensor pasivo"
+        },
+        {
+          "id": "l4_q002_wrong_b",
+          "text": "Base de datos"
+        }
+      ],
+      "correct_option_id": "l4_q002_correct",
+      "explanation": "El actuador convierte una señal de control en una acción física.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q003",
+      "category": "automation",
+      "difficulty": 2,
+      "prompt": "¿Qué representa un PLC en una celda industrial?",
+      "options": [
+        {
+          "id": "l4_q003_wrong_a",
+          "text": "Protocolo de correo"
+        },
+        {
+          "id": "l4_q003_correct",
+          "text": "Controlador lógico programable"
+        },
+        {
+          "id": "l4_q003_wrong_b",
+          "text": "Fuente de datos exclusivamente"
+        }
+      ],
+      "correct_option_id": "l4_q003_correct",
+      "explanation": "El PLC ejecuta lógica de control y lee entradas industriales.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q004",
+      "category": "automation",
+      "difficulty": 2,
+      "prompt": "¿Qué hace un paro de emergencia correctamente diseñado?",
+      "options": [
+        {
+          "id": "l4_q004_wrong_b",
+          "text": "Reinicia el PLC sin revisar"
+        },
+        {
+          "id": "l4_q004_wrong_a",
+          "text": "Aumenta la velocidad del motor"
+        },
+        {
+          "id": "l4_q004_correct",
+          "text": "Lleva la máquina a un estado de riesgo reducido"
+        }
+      ],
+      "correct_option_id": "l4_q004_correct",
+      "explanation": "El paro de emergencia reduce el riesgo mediante una función de seguridad.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q005",
+      "category": "automation",
+      "difficulty": 2,
+      "prompt": "¿Qué elemento compara una señal medida con una referencia para corregir el proceso?",
+      "options": [
+        {
+          "id": "l4_q005_correct",
+          "text": "Controlador"
+        },
+        {
+          "id": "l4_q005_wrong_a",
+          "text": "Filtro de aire"
+        },
+        {
+          "id": "l4_q005_wrong_b",
+          "text": "Convertidor de archivo"
+        }
+      ],
+      "correct_option_id": "l4_q005_correct",
+      "explanation": "El controlador calcula la acción a partir del error entre medición y referencia.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q006",
+      "category": "automation",
+      "difficulty": 3,
+      "prompt": "¿Qué significa realimentación en un sistema de control?",
+      "options": [
+        {
+          "id": "l4_q006_wrong_a",
+          "text": "Desconectar todos los sensores"
+        },
+        {
+          "id": "l4_q006_correct",
+          "text": "Usar la salida medida para ajustar la entrada"
+        },
+        {
+          "id": "l4_q006_wrong_b",
+          "text": "Repetir el ciclo sin medir"
+        }
+      ],
+      "correct_option_id": "l4_q006_correct",
+      "explanation": "La realimentación permite corregir el comportamiento según la salida observada.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q007",
+      "category": "algorithms",
+      "difficulty": 1,
+      "prompt": "¿Qué propiedad debe tener un algoritmo para resolver una tarea?",
+      "options": [
+        {
+          "id": "l4_q007_wrong_b",
+          "text": "Un bucle necesariamente infinito"
+        },
+        {
+          "id": "l4_q007_wrong_a",
+          "text": "Instrucciones contradictorias"
+        },
+        {
+          "id": "l4_q007_correct",
+          "text": "Pasos claros y finitos"
+        }
+      ],
+      "correct_option_id": "l4_q007_correct",
+      "explanation": "Un algoritmo define pasos precisos que terminan para entradas válidas.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q008",
+      "category": "algorithms",
+      "difficulty": 2,
+      "prompt": "¿Qué estructura de datos sigue el principio último en entrar, primero en salir?",
+      "options": [
+        {
+          "id": "l4_q008_correct",
+          "text": "Pila"
+        },
+        {
+          "id": "l4_q008_wrong_a",
+          "text": "Cola FIFO"
+        },
+        {
+          "id": "l4_q008_wrong_b",
+          "text": "Árbol binario siempre balanceado"
+        }
+      ],
+      "correct_option_id": "l4_q008_correct",
+      "explanation": "Una pila utiliza el orden LIFO.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q009",
+      "category": "algorithms",
+      "difficulty": 2,
+      "prompt": "¿Qué estructura procesa primero el elemento que llegó antes?",
+      "options": [
+        {
+          "id": "l4_q009_wrong_a",
+          "text": "Pila LIFO"
+        },
+        {
+          "id": "l4_q009_correct",
+          "text": "Cola FIFO"
+        },
+        {
+          "id": "l4_q009_wrong_b",
+          "text": "Grafo no dirigido"
+        }
+      ],
+      "correct_option_id": "l4_q009_correct",
+      "explanation": "Una cola FIFO atiende elementos según su orden de llegada.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q010",
+      "category": "algorithms",
+      "difficulty": 3,
+      "prompt": "¿Qué complejidad describe una búsqueda binaria en una lista ordenada?",
+      "options": [
+        {
+          "id": "l4_q010_wrong_b",
+          "text": "O(2ⁿ)"
+        },
+        {
+          "id": "l4_q010_wrong_a",
+          "text": "O(n²)"
+        },
+        {
+          "id": "l4_q010_correct",
+          "text": "O(log n)"
+        }
+      ],
+      "correct_option_id": "l4_q010_correct",
+      "explanation": "Cada paso descarta aproximadamente la mitad del rango de búsqueda.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q011",
+      "category": "algorithms",
+      "difficulty": 3,
+      "prompt": "¿Qué técnica resuelve un problema dividiéndolo en subproblemas superpuestos y guardando resultados?",
+      "options": [
+        {
+          "id": "l4_q011_correct",
+          "text": "Programación dinámica"
+        },
+        {
+          "id": "l4_q011_wrong_a",
+          "text": "Búsqueda lineal sin memoria"
+        },
+        {
+          "id": "l4_q011_wrong_b",
+          "text": "Cifrado simétrico"
+        }
+      ],
+      "correct_option_id": "l4_q011_correct",
+      "explanation": "La programación dinámica reutiliza resultados de subproblemas.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q012",
+      "category": "software_engineering",
+      "difficulty": 1,
+      "prompt": "¿Qué representa una prueba unitaria?",
+      "options": [
+        {
+          "id": "l4_q012_wrong_a",
+          "text": "Mide el FPS del juego"
+        },
+        {
+          "id": "l4_q012_correct",
+          "text": "Verifica una unidad pequeña de código de forma aislada"
+        },
+        {
+          "id": "l4_q012_wrong_b",
+          "text": "Instala el programa en producción"
+        }
+      ],
+      "correct_option_id": "l4_q012_correct",
+      "explanation": "Una prueba unitaria valida el comportamiento de una función o componente reducido.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q013",
+      "category": "software_engineering",
+      "difficulty": 2,
+      "prompt": "¿Qué busca una revisión de código?",
+      "options": [
+        {
+          "id": "l4_q013_wrong_b",
+          "text": "Eliminar las pruebas"
+        },
+        {
+          "id": "l4_q013_wrong_a",
+          "text": "Cambiar el lenguaje del proyecto"
+        },
+        {
+          "id": "l4_q013_correct",
+          "text": "Detectar errores y mejorar claridad antes de integrar cambios"
+        }
+      ],
+      "correct_option_id": "l4_q013_correct",
+      "explanation": "La revisión permite encontrar defectos y compartir criterios técnicos.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q014",
+      "category": "software_engineering",
+      "difficulty": 2,
+      "prompt": "¿Qué documento registra cambios importantes entre versiones?",
+      "options": [
+        {
+          "id": "l4_q014_correct",
+          "text": "Changelog"
+        },
+        {
+          "id": "l4_q014_wrong_a",
+          "text": "Archivo de caché"
+        },
+        {
+          "id": "l4_q014_wrong_b",
+          "text": "Volcado de memoria"
+        }
+      ],
+      "correct_option_id": "l4_q014_correct",
+      "explanation": "Un changelog resume cambios relevantes por versión.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q015",
+      "category": "software_engineering",
+      "difficulty": 3,
+      "prompt": "¿Qué principio reduce dependencias innecesarias entre módulos?",
+      "options": [
+        {
+          "id": "l4_q015_wrong_a",
+          "text": "Estado global compartido por todo el programa"
+        },
+        {
+          "id": "l4_q015_correct",
+          "text": "Acoplamiento bajo"
+        },
+        {
+          "id": "l4_q015_wrong_b",
+          "text": "Duplicación de lógica"
+        }
+      ],
+      "correct_option_id": "l4_q015_correct",
+      "explanation": "El acoplamiento bajo permite cambiar módulos con menos efectos laterales.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q016",
+      "category": "industrial_safety",
+      "difficulty": 1,
+      "prompt": "¿Qué debe hacerse antes de intervenir un motor eléctrico?",
+      "options": [
+        {
+          "id": "l4_q016_wrong_b",
+          "text": "Puentea el sensor de seguridad"
+        },
+        {
+          "id": "l4_q016_wrong_a",
+          "text": "Retirar la guarda con el motor encendido"
+        },
+        {
+          "id": "l4_q016_correct",
+          "text": "Aislar, bloquear y verificar ausencia de energía"
+        }
+      ],
+      "correct_option_id": "l4_q016_correct",
+      "explanation": "El bloqueo y verificación previenen energización inesperada.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q017",
+      "category": "industrial_safety",
+      "difficulty": 2,
+      "prompt": "¿Qué dato se revisa si un motor se sobrecalienta?",
+      "options": [
+        {
+          "id": "l4_q017_correct",
+          "text": "Carga, ventilación y corriente"
+        },
+        {
+          "id": "l4_q017_wrong_a",
+          "text": "Color de la pantalla HMI"
+        },
+        {
+          "id": "l4_q017_wrong_b",
+          "text": "Nombre del operador únicamente"
+        }
+      ],
+      "correct_option_id": "l4_q017_correct",
+      "explanation": "Carga excesiva o mala ventilación pueden elevar la temperatura.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q018",
+      "category": "industrial_safety",
+      "difficulty": 2,
+      "prompt": "¿Qué acción es correcta ante una fuga en un pasillo?",
+      "options": [
+        {
+          "id": "l4_q018_wrong_a",
+          "text": "Dejar transitar al personal"
+        },
+        {
+          "id": "l4_q018_correct",
+          "text": "Aislar y señalizar el área antes de intervenir"
+        },
+        {
+          "id": "l4_q018_wrong_b",
+          "text": "Ocultar la fuga con una caja"
+        }
+      ],
+      "correct_option_id": "l4_q018_correct",
+      "explanation": "Aislar y señalizar reduce la exposición mientras se corrige la fuga.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q019",
+      "category": "cybersecurity",
+      "difficulty": 2,
+      "prompt": "¿Qué práctica protege una interfaz de control industrial expuesta?",
+      "options": [
+        {
+          "id": "l4_q019_wrong_b",
+          "text": "Compartir una cuenta común"
+        },
+        {
+          "id": "l4_q019_wrong_a",
+          "text": "Publicarla sin contraseña"
+        },
+        {
+          "id": "l4_q019_correct",
+          "text": "Segmentarla y limitar el acceso con controles autenticados"
+        }
+      ],
+      "correct_option_id": "l4_q019_correct",
+      "explanation": "Segmentación y acceso controlado reducen superficie de ataque.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l4_q020",
+      "category": "cybersecurity",
+      "difficulty": 3,
+      "prompt": "¿Qué principio evita que un usuario de mantenimiento tenga permisos innecesarios?",
+      "options": [
+        {
+          "id": "l4_q020_correct",
+          "text": "Mínimo privilegio"
+        },
+        {
+          "id": "l4_q020_wrong_a",
+          "text": "Contraseña compartida"
+        },
+        {
+          "id": "l4_q020_wrong_b",
+          "text": "Acceso anónimo"
+        }
+      ],
+      "correct_option_id": "l4_q020_correct",
+      "explanation": "El mínimo privilegio limita cada cuenta a las tareas requeridas.",
+      "levels": [
+        4,
+        7
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q001",
+      "category": "electrical_safety",
+      "difficulty": 1,
+      "prompt": "¿Qué se debe hacer antes de revisar un tablero de cafetería?",
+      "options": [
+        {
+          "id": "l5_q001_correct",
+          "text": "Aislar la alimentación y verificar ausencia de tensión"
+        },
+        {
+          "id": "l5_q001_wrong_a",
+          "text": "Cambiar el fusible con el tablero energizado"
+        },
+        {
+          "id": "l5_q001_wrong_b",
+          "text": "Puentea la protección"
+        }
+      ],
+      "correct_option_id": "l5_q001_correct",
+      "explanation": "Aísla y mide antes de manipular el tablero.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q002",
+      "category": "electrical_safety",
+      "difficulty": 1,
+      "prompt": "¿Qué hace un interruptor termomagnético?",
+      "options": [
+        {
+          "id": "l5_q002_wrong_a",
+          "text": "Regula el volumen del sistema de audio"
+        },
+        {
+          "id": "l5_q002_correct",
+          "text": "Protege ante sobrecargas y cortocircuitos"
+        },
+        {
+          "id": "l5_q002_wrong_b",
+          "text": "Almacena energía de respaldo"
+        }
+      ],
+      "correct_option_id": "l5_q002_correct",
+      "explanation": "Su disparo térmico y magnético interrumpe corrientes peligrosas.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q003",
+      "category": "electrical_safety",
+      "difficulty": 2,
+      "prompt": "¿Qué haces si un interruptor vuelve a dispararse?",
+      "options": [
+        {
+          "id": "l5_q003_wrong_b",
+          "text": "Instalar uno de mayor corriente sin cálculo"
+        },
+        {
+          "id": "l5_q003_wrong_a",
+          "text": "Sostener la palanca arriba"
+        },
+        {
+          "id": "l5_q003_correct",
+          "text": "Investigar la causa antes de rearmarlo"
+        }
+      ],
+      "correct_option_id": "l5_q003_correct",
+      "explanation": "No se debe forzar una protección que sigue actuando.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q004",
+      "category": "emergency_power",
+      "difficulty": 1,
+      "prompt": "¿Qué mantiene iluminada una ruta durante un corte de energía?",
+      "options": [
+        {
+          "id": "l5_q004_correct",
+          "text": "Circuito de iluminación de emergencia"
+        },
+        {
+          "id": "l5_q004_wrong_a",
+          "text": "Iluminación decorativa del comedor"
+        },
+        {
+          "id": "l5_q004_wrong_b",
+          "text": "Pantalla de una caja registradora"
+        }
+      ],
+      "correct_option_id": "l5_q004_correct",
+      "explanation": "La iluminación de emergencia conserva una ruta visible durante el corte.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q005",
+      "category": "emergency_power",
+      "difficulty": 2,
+      "prompt": "¿Qué prueba comprueba si una lámpara autónoma conserva energía?",
+      "options": [
+        {
+          "id": "l5_q005_wrong_a",
+          "text": "Cambiar el color del indicador"
+        },
+        {
+          "id": "l5_q005_correct",
+          "text": "Prueba funcional y revisión de batería"
+        },
+        {
+          "id": "l5_q005_wrong_b",
+          "text": "Desconectar el cargador permanentemente"
+        }
+      ],
+      "correct_option_id": "l5_q005_correct",
+      "explanation": "Una prueba funcional confirma que la unidad responde ante una falla de red.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q006",
+      "category": "food_service_safety",
+      "difficulty": 1,
+      "prompt": "¿Por qué se evita el contacto de cables dañados con superficies húmedas?",
+      "options": [
+        {
+          "id": "l5_q006_wrong_b",
+          "text": "La humedad reinicia el servidor"
+        },
+        {
+          "id": "l5_q006_wrong_a",
+          "text": "El agua mejora el aislamiento eléctrico"
+        },
+        {
+          "id": "l5_q006_correct",
+          "text": "El agua y la humedad aumentan el riesgo de choque"
+        }
+      ],
+      "correct_option_id": "l5_q006_correct",
+      "explanation": "La humedad puede facilitar trayectorias de corriente peligrosas.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q007",
+      "category": "food_service_safety",
+      "difficulty": 2,
+      "prompt": "¿Qué debe hacerse con un equipo de cocina que tiene cable pelado?",
+      "options": [
+        {
+          "id": "l5_q007_correct",
+          "text": "Desconectarlo de forma segura y reportarlo para reparación"
+        },
+        {
+          "id": "l5_q007_wrong_a",
+          "text": "Cubrirlo con papel y seguir usándolo"
+        },
+        {
+          "id": "l5_q007_wrong_b",
+          "text": "Aumentar su voltaje"
+        }
+      ],
+      "correct_option_id": "l5_q007_correct",
+      "explanation": "Un cable dañado debe retirarse de servicio y repararse correctamente.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q008",
+      "category": "diagnostics",
+      "difficulty": 1,
+      "prompt": "¿Qué significa que un fusible esté abierto?",
+      "options": [
+        {
+          "id": "l5_q008_wrong_a",
+          "text": "La resistencia se volvió cero"
+        },
+        {
+          "id": "l5_q008_correct",
+          "text": "Se interrumpió la continuidad del circuito"
+        },
+        {
+          "id": "l5_q008_wrong_b",
+          "text": "El equipo está conectado a tierra"
+        }
+      ],
+      "correct_option_id": "l5_q008_correct",
+      "explanation": "Un fusible abierto impide que la corriente siga por esa rama.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q009",
+      "category": "diagnostics",
+      "difficulty": 2,
+      "prompt": "¿Qué prueba ayuda a encontrar un conductor interrumpido?",
+      "options": [
+        {
+          "id": "l5_q009_wrong_b",
+          "text": "Temperatura del refrigerador"
+        },
+        {
+          "id": "l5_q009_wrong_a",
+          "text": "Brillo de la pantalla"
+        },
+        {
+          "id": "l5_q009_correct",
+          "text": "Continuidad con el circuito desenergizado"
+        }
+      ],
+      "correct_option_id": "l5_q009_correct",
+      "explanation": "La prueba de continuidad detecta un camino eléctrico abierto.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q010",
+      "category": "diagnostics",
+      "difficulty": 2,
+      "prompt": "¿Qué revisas primero si varias luminarias dejan de funcionar?",
+      "options": [
+        {
+          "id": "l5_q010_correct",
+          "text": "Protección, alimentación y conexiones comunes"
+        },
+        {
+          "id": "l5_q010_wrong_a",
+          "text": "Cambiar todas las lámparas al azar"
+        },
+        {
+          "id": "l5_q010_wrong_b",
+          "text": "Subir el voltaje de la fuente"
+        }
+      ],
+      "correct_option_id": "l5_q010_correct",
+      "explanation": "Un punto común de alimentación puede afectar varias luminarias.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q011",
+      "category": "maintenance",
+      "difficulty": 1,
+      "prompt": "¿Para qué se registra una reparación?",
+      "options": [
+        {
+          "id": "l5_q011_wrong_a",
+          "text": "Para reemplazar las protecciones"
+        },
+        {
+          "id": "l5_q011_correct",
+          "text": "Para conservar historial y facilitar diagnósticos futuros"
+        },
+        {
+          "id": "l5_q011_wrong_b",
+          "text": "Para evitar probar el equipo"
+        }
+      ],
+      "correct_option_id": "l5_q011_correct",
+      "explanation": "El registro permite rastrear fallas y tareas anteriores.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q012",
+      "category": "maintenance",
+      "difficulty": 2,
+      "prompt": "¿Qué confirma que el circuito reparado está listo?",
+      "options": [
+        {
+          "id": "l5_q012_wrong_b",
+          "text": "Que la carcasa está cerrada sin inspección"
+        },
+        {
+          "id": "l5_q012_wrong_a",
+          "text": "Que el indicador se ve encendido desde lejos"
+        },
+        {
+          "id": "l5_q012_correct",
+          "text": "Prueba segura y registro del resultado"
+        }
+      ],
+      "correct_option_id": "l5_q012_correct",
+      "explanation": "Se debe comprobar funcionamiento y documentar la prueba.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q013",
+      "category": "maintenance",
+      "difficulty": 2,
+      "prompt": "¿Qué se debe hacer con herramientas antes de reenergizar?",
+      "options": [
+        {
+          "id": "l5_q013_correct",
+          "text": "Retirarlas y revisar las conexiones"
+        },
+        {
+          "id": "l5_q013_wrong_a",
+          "text": "Dejarlas dentro del tablero"
+        },
+        {
+          "id": "l5_q013_wrong_b",
+          "text": "Usarlas para fijar el interruptor"
+        }
+      ],
+      "correct_option_id": "l5_q013_correct",
+      "explanation": "El área debe quedar despejada antes de volver a alimentar el circuito.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q014",
+      "category": "energy",
+      "difficulty": 1,
+      "prompt": "¿Qué unidad mide la potencia eléctrica?",
+      "options": [
+        {
+          "id": "l5_q014_wrong_a",
+          "text": "Ohm"
+        },
+        {
+          "id": "l5_q014_correct",
+          "text": "Watt"
+        },
+        {
+          "id": "l5_q014_wrong_b",
+          "text": "Hertz por metro"
+        }
+      ],
+      "correct_option_id": "l5_q014_correct",
+      "explanation": "El watt expresa potencia, energía transferida por unidad de tiempo.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q015",
+      "category": "energy",
+      "difficulty": 2,
+      "prompt": "¿Qué puede causar una sobrecarga en un circuito?",
+      "options": [
+        {
+          "id": "l5_q015_wrong_b",
+          "text": "Medir la continuidad sin tensión"
+        },
+        {
+          "id": "l5_q015_wrong_a",
+          "text": "Usar una etiqueta de mantenimiento"
+        },
+        {
+          "id": "l5_q015_correct",
+          "text": "Conectar cargas cuya corriente total supera su capacidad"
+        }
+      ],
+      "correct_option_id": "l5_q015_correct",
+      "explanation": "La corriente excesiva puede calentar conductores y disparar protecciones.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q016",
+      "category": "energy",
+      "difficulty": 2,
+      "prompt": "¿Por qué conviene separar equipos de cocina de otros circuitos?",
+      "options": [
+        {
+          "id": "l5_q016_correct",
+          "text": "Para dimensionar y proteger las cargas de forma adecuada"
+        },
+        {
+          "id": "l5_q016_wrong_a",
+          "text": "Para que compartan siempre un solo fusible"
+        },
+        {
+          "id": "l5_q016_wrong_b",
+          "text": "Para evitar identificar los circuitos"
+        }
+      ],
+      "correct_option_id": "l5_q016_correct",
+      "explanation": "La distribución adecuada evita sobrecargas y simplifica mantenimiento.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q017",
+      "category": "cybersecurity",
+      "difficulty": 1,
+      "prompt": "¿Qué práctica protege el panel digital de pedidos?",
+      "options": [
+        {
+          "id": "l5_q017_wrong_a",
+          "text": "Dejar la sesión administrativa abierta"
+        },
+        {
+          "id": "l5_q017_correct",
+          "text": "Usar cuentas individuales y contraseñas únicas"
+        },
+        {
+          "id": "l5_q017_wrong_b",
+          "text": "Pegar la contraseña en el mostrador"
+        }
+      ],
+      "correct_option_id": "l5_q017_correct",
+      "explanation": "Las cuentas individuales permiten controlar el acceso y la actividad.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q018",
+      "category": "cybersecurity",
+      "difficulty": 2,
+      "prompt": "¿Qué debes hacer ante un enlace sospechoso de proveedor?",
+      "options": [
+        {
+          "id": "l5_q018_wrong_b",
+          "text": "Reenviarlo a todos los empleados"
+        },
+        {
+          "id": "l5_q018_wrong_a",
+          "text": "Ingresar credenciales para comprobarlo"
+        },
+        {
+          "id": "l5_q018_correct",
+          "text": "Verificarlo por un canal conocido antes de abrirlo"
+        }
+      ],
+      "correct_option_id": "l5_q018_correct",
+      "explanation": "La verificación por un canal confiable reduce el riesgo de phishing.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q019",
+      "category": "backups",
+      "difficulty": 2,
+      "prompt": "¿Qué ayuda a recuperar el sistema de cobro tras un fallo de disco?",
+      "options": [
+        {
+          "id": "l5_q019_correct",
+          "text": "Respaldos recientes cuya restauración se haya probado"
+        },
+        {
+          "id": "l5_q019_wrong_a",
+          "text": "Un duplicado de la contraseña"
+        },
+        {
+          "id": "l5_q019_wrong_b",
+          "text": "Eliminar los registros"
+        }
+      ],
+      "correct_option_id": "l5_q019_correct",
+      "explanation": "Un respaldo verificado permite recuperar datos y configuración.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l5_q020",
+      "category": "networking",
+      "difficulty": 2,
+      "prompt": "¿Qué servicio asigna automáticamente direcciones a una terminal de caja?",
+      "options": [
+        {
+          "id": "l5_q020_wrong_a",
+          "text": "DNS exclusivamente"
+        },
+        {
+          "id": "l5_q020_correct",
+          "text": "DHCP"
+        },
+        {
+          "id": "l5_q020_wrong_b",
+          "text": "SSH"
+        }
+      ],
+      "correct_option_id": "l5_q020_correct",
+      "explanation": "DHCP puede asignar dirección IP, gateway y DNS al cliente.",
+      "levels": [
+        5
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q001",
+      "category": "electrical_distribution",
+      "difficulty": 1,
+      "prompt": "¿Qué función cumple un transformador de distribución?",
+      "options": [
+        {
+          "id": "l6_q001_wrong_a",
+          "text": "Almacenar archivos"
+        },
+        {
+          "id": "l6_q001_correct",
+          "text": "Cambiar niveles de tensión mediante inducción"
+        },
+        {
+          "id": "l6_q001_wrong_b",
+          "text": "Medir la humedad ambiental"
+        }
+      ],
+      "correct_option_id": "l6_q001_correct",
+      "explanation": "El transformador transfiere energía y adapta niveles de tensión en corriente alterna.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q002",
+      "category": "electrical_distribution",
+      "difficulty": 1,
+      "prompt": "¿Qué mide un interruptor diferencial?",
+      "options": [
+        {
+          "id": "l6_q002_wrong_b",
+          "text": "Temperatura de una lámpara"
+        },
+        {
+          "id": "l6_q002_wrong_a",
+          "text": "Frecuencia de un servidor"
+        },
+        {
+          "id": "l6_q002_correct",
+          "text": "Desequilibrio entre corriente de ida y retorno"
+        }
+      ],
+      "correct_option_id": "l6_q002_correct",
+      "explanation": "El diferencial detecta fugas comparando las corrientes de los conductores.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q003",
+      "category": "electrical_distribution",
+      "difficulty": 2,
+      "prompt": "¿Qué debe revisarse antes de rearmar una protección que disparó?",
+      "options": [
+        {
+          "id": "l6_q003_correct",
+          "text": "La causa del disparo y el estado seguro del circuito"
+        },
+        {
+          "id": "l6_q003_wrong_a",
+          "text": "El brillo de la señalización"
+        },
+        {
+          "id": "l6_q003_wrong_b",
+          "text": "La resolución del mapa"
+        }
+      ],
+      "correct_option_id": "l6_q003_correct",
+      "explanation": "Antes de rearmar se identifica y corrige la condición que originó el disparo.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q004",
+      "category": "electrical_distribution",
+      "difficulty": 2,
+      "prompt": "¿Qué riesgo reduce una correcta puesta a tierra?",
+      "options": [
+        {
+          "id": "l6_q004_wrong_a",
+          "text": "La latencia de red"
+        },
+        {
+          "id": "l6_q004_correct",
+          "text": "Tensiones peligrosas en partes conductoras expuestas"
+        },
+        {
+          "id": "l6_q004_wrong_b",
+          "text": "El consumo de memoria RAM"
+        }
+      ],
+      "correct_option_id": "l6_q004_correct",
+      "explanation": "La puesta a tierra ofrece un camino de protección ante fallas según el diseño.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q005",
+      "category": "generation",
+      "difficulty": 1,
+      "prompt": "¿Qué representa el factor de carga de un generador?",
+      "options": [
+        {
+          "id": "l6_q005_wrong_b",
+          "text": "Frecuencia de actualización del panel"
+        },
+        {
+          "id": "l6_q005_wrong_a",
+          "text": "Tamaño físico del gabinete"
+        },
+        {
+          "id": "l6_q005_correct",
+          "text": "Relación entre carga aplicada y capacidad nominal"
+        }
+      ],
+      "correct_option_id": "l6_q005_correct",
+      "explanation": "El factor compara la potencia utilizada con la capacidad del equipo.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q006",
+      "category": "generation",
+      "difficulty": 2,
+      "prompt": "¿Qué puede indicar un aumento anormal de temperatura en el transformador?",
+      "options": [
+        {
+          "id": "l6_q006_correct",
+          "text": "Sobrecarga, mala ventilación o una falla"
+        },
+        {
+          "id": "l6_q006_wrong_a",
+          "text": "Mejor eficiencia garantizada"
+        },
+        {
+          "id": "l6_q006_wrong_b",
+          "text": "Una actualización pendiente de DNS"
+        }
+      ],
+      "correct_option_id": "l6_q006_correct",
+      "explanation": "Temperatura elevada requiere revisar carga, refrigeración y condición del equipo.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q007",
+      "category": "generation",
+      "difficulty": 2,
+      "prompt": "¿Qué debe comprobarse antes de conectar un generador a una red?",
+      "options": [
+        {
+          "id": "l6_q007_wrong_a",
+          "text": "Que las luces tengan el mismo color"
+        },
+        {
+          "id": "l6_q007_correct",
+          "text": "Sincronización, protecciones y procedimiento autorizado"
+        },
+        {
+          "id": "l6_q007_wrong_b",
+          "text": "La contraseña del router"
+        }
+      ],
+      "correct_option_id": "l6_q007_correct",
+      "explanation": "La conexión en paralelo requiere sincronización y coordinación de protecciones.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q008",
+      "category": "controls",
+      "difficulty": 1,
+      "prompt": "¿Qué componente conmuta una carga usando una señal de control?",
+      "options": [
+        {
+          "id": "l6_q008_wrong_b",
+          "text": "Conector de audio"
+        },
+        {
+          "id": "l6_q008_wrong_a",
+          "text": "Resistencia de medición únicamente"
+        },
+        {
+          "id": "l6_q008_correct",
+          "text": "Relé"
+        }
+      ],
+      "correct_option_id": "l6_q008_correct",
+      "explanation": "Un relé usa una señal para abrir o cerrar contactos de otra parte del circuito.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q009",
+      "category": "controls",
+      "difficulty": 2,
+      "prompt": "¿Qué se inspecciona si un relé no cambia de estado?",
+      "options": [
+        {
+          "id": "l6_q009_correct",
+          "text": "Señal de control, bobina y alimentación"
+        },
+        {
+          "id": "l6_q009_wrong_a",
+          "text": "Solo la etiqueta exterior"
+        },
+        {
+          "id": "l6_q009_wrong_b",
+          "text": "El número de ventanas cercanas"
+        }
+      ],
+      "correct_option_id": "l6_q009_correct",
+      "explanation": "La señal y la bobina determinan si el relé puede conmutar.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q010",
+      "category": "controls",
+      "difficulty": 2,
+      "prompt": "¿Qué hace un sensor de corriente en un tablero?",
+      "options": [
+        {
+          "id": "l6_q010_wrong_a",
+          "text": "Conecta dominios DNS"
+        },
+        {
+          "id": "l6_q010_correct",
+          "text": "Mide o detecta la corriente que circula"
+        },
+        {
+          "id": "l6_q010_wrong_b",
+          "text": "Almacena energía mecánica"
+        }
+      ],
+      "correct_option_id": "l6_q010_correct",
+      "explanation": "El sensor proporciona una señal relacionada con la corriente del conductor.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q011",
+      "category": "automation",
+      "difficulty": 2,
+      "prompt": "¿Qué condición debería activar un apagado de seguridad?",
+      "options": [
+        {
+          "id": "l6_q011_wrong_b",
+          "text": "El cambio de nombre del operador"
+        },
+        {
+          "id": "l6_q011_wrong_a",
+          "text": "Una variación de color del fondo"
+        },
+        {
+          "id": "l6_q011_correct",
+          "text": "Una condición peligrosa definida en el análisis de riesgos"
+        }
+      ],
+      "correct_option_id": "l6_q011_correct",
+      "explanation": "Las condiciones de seguridad deben derivarse del riesgo y llevar a un estado seguro.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q012",
+      "category": "automation",
+      "difficulty": 3,
+      "prompt": "¿Qué ventaja tiene una secuencia de arranque interbloqueada?",
+      "options": [
+        {
+          "id": "l6_q012_correct",
+          "text": "Evita iniciar equipos si faltan condiciones seguras"
+        },
+        {
+          "id": "l6_q012_wrong_a",
+          "text": "Elimina la necesidad de mantenimiento"
+        },
+        {
+          "id": "l6_q012_wrong_b",
+          "text": "Mantiene todos los motores siempre encendidos"
+        }
+      ],
+      "correct_option_id": "l6_q012_correct",
+      "explanation": "Los interbloqueos impiden una acción hasta cumplir sus condiciones.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q013",
+      "category": "monitoring",
+      "difficulty": 1,
+      "prompt": "¿Qué unidad se usa para medir energía consumida por una instalación?",
+      "options": [
+        {
+          "id": "l6_q013_wrong_a",
+          "text": "Ohm por segundo"
+        },
+        {
+          "id": "l6_q013_correct",
+          "text": "Kilowatt-hora"
+        },
+        {
+          "id": "l6_q013_wrong_b",
+          "text": "Hertz cúbico"
+        }
+      ],
+      "correct_option_id": "l6_q013_correct",
+      "explanation": "El kilowatt-hora cuantifica energía eléctrica utilizada.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q014",
+      "category": "monitoring",
+      "difficulty": 2,
+      "prompt": "¿Qué aporta registrar corriente y tensión a lo largo del tiempo?",
+      "options": [
+        {
+          "id": "l6_q014_wrong_b",
+          "text": "Cifra automáticamente la red"
+        },
+        {
+          "id": "l6_q014_wrong_a",
+          "text": "Aumenta físicamente la capacidad del cable"
+        },
+        {
+          "id": "l6_q014_correct",
+          "text": "Ayuda a detectar tendencias y anomalías"
+        }
+      ],
+      "correct_option_id": "l6_q014_correct",
+      "explanation": "Las mediciones históricas permiten comparar operación y detectar cambios.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q015",
+      "category": "maintenance",
+      "difficulty": 2,
+      "prompt": "¿Qué prueba se realiza después de una reparación eléctrica?",
+      "options": [
+        {
+          "id": "l6_q015_correct",
+          "text": "Prueba funcional controlada y verificación de protecciones"
+        },
+        {
+          "id": "l6_q015_wrong_a",
+          "text": "Retirar la etiqueta antes de inspeccionar"
+        },
+        {
+          "id": "l6_q015_wrong_b",
+          "text": "Conectar todas las cargas a la vez"
+        }
+      ],
+      "correct_option_id": "l6_q015_correct",
+      "explanation": "La prueba confirma la función sin exceder condiciones seguras.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q016",
+      "category": "maintenance",
+      "difficulty": 2,
+      "prompt": "¿Por qué se etiquetan los circuitos intervenidos?",
+      "options": [
+        {
+          "id": "l6_q016_wrong_a",
+          "text": "Para ocultar el número de circuito"
+        },
+        {
+          "id": "l6_q016_correct",
+          "text": "Para identificar el trabajo y evitar una energización inadvertida"
+        },
+        {
+          "id": "l6_q016_wrong_b",
+          "text": "Para reemplazar el bloqueo"
+        }
+      ],
+      "correct_option_id": "l6_q016_correct",
+      "explanation": "El etiquetado comunica la intervención y complementa el aislamiento.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q017",
+      "category": "cybersecurity",
+      "difficulty": 2,
+      "prompt": "¿Qué medida protege un controlador industrial conectado a la red?",
+      "options": [
+        {
+          "id": "l6_q017_wrong_b",
+          "text": "Usar una cuenta compartida sin registro"
+        },
+        {
+          "id": "l6_q017_wrong_a",
+          "text": "Conectarlo directamente a una red pública"
+        },
+        {
+          "id": "l6_q017_correct",
+          "text": "Segmentarlo y permitir solo accesos necesarios"
+        }
+      ],
+      "correct_option_id": "l6_q017_correct",
+      "explanation": "La segmentación y el acceso mínimo limitan exposición y movimiento lateral.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q018",
+      "category": "cybersecurity",
+      "difficulty": 3,
+      "prompt": "¿Qué es un inventario de activos industriales?",
+      "options": [
+        {
+          "id": "l6_q018_correct",
+          "text": "Registro de equipos, software y conexiones relevantes"
+        },
+        {
+          "id": "l6_q018_wrong_a",
+          "text": "Una lista de contraseñas públicas"
+        },
+        {
+          "id": "l6_q018_wrong_b",
+          "text": "Un historial de consumo de agua"
+        }
+      ],
+      "correct_option_id": "l6_q018_correct",
+      "explanation": "El inventario ayuda a gestionar riesgos y planear actualizaciones.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q019",
+      "category": "networking",
+      "difficulty": 2,
+      "prompt": "¿Qué servicio traduce el nombre de un panel a su dirección IP?",
+      "options": [
+        {
+          "id": "l6_q019_wrong_a",
+          "text": "NTP"
+        },
+        {
+          "id": "l6_q019_correct",
+          "text": "DNS"
+        },
+        {
+          "id": "l6_q019_wrong_b",
+          "text": "DHCP exclusivamente"
+        }
+      ],
+      "correct_option_id": "l6_q019_correct",
+      "explanation": "DNS resuelve nombres de host a registros de dirección.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    },
+    {
+      "id": "l6_q020",
+      "category": "networking",
+      "difficulty": 3,
+      "prompt": "¿Qué conviene verificar si un panel no alcanza su gateway?",
+      "options": [
+        {
+          "id": "l6_q020_wrong_b",
+          "text": "El brillo del monitor"
+        },
+        {
+          "id": "l6_q020_wrong_a",
+          "text": "El modelo del teclado"
+        },
+        {
+          "id": "l6_q020_correct",
+          "text": "Dirección IP, máscara, enlace y ruta local"
+        }
+      ],
+      "correct_option_id": "l6_q020_correct",
+      "explanation": "La configuración IP y el enlace determinan el acceso a la puerta de enlace.",
+      "levels": [
+        6,
+        9
+      ],
+      "authorized_character": "any"
+    }
+  ]
+}
