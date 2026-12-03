@@ -1,0 +1,452 @@
+﻿archivo,ancho_px,alto_px,sample_rate_hz,duracion_ms,tipo,animacion_o_recorte,transparencia,uso_previsto,procesamiento,modo_imagen
+assets/audio/answer_correct.wav,0,0,22050,310,Audio / efecto,efecto corto original,No aplica,Compartido,Generado localmente,WAV mono PCM
+assets/audio/answer_wrong.wav,0,0,22050,240,Audio / efecto,efecto corto original,No aplica,Compartido,Generado localmente,WAV mono PCM
+assets/audio/damage.wav,0,0,22050,240,Audio / efecto,efecto corto original,No aplica,Compartido,Generado localmente,WAV mono PCM
+assets/audio/jump.wav,0,0,22050,200,Audio / efecto,efecto corto original,No aplica,Compartido,Generado localmente,WAV mono PCM
+assets/audio/repair.wav,0,0,22050,380,Audio / efecto,efecto corto original,No aplica,Compartido,Generado localmente,WAV mono PCM
+assets/audio/robot_destroy.wav,0,0,22050,420,Audio / efecto,efecto corto original,No aplica,Compartido,Generado localmente,WAV mono PCM
+assets/audio/ui_confirm.wav,0,0,22050,160,Audio / efecto,efecto corto original,No aplica,Compartido,Generado localmente,WAV mono PCM
+assets/branding/icono_switch_up.ico,256,256,,,Interfaz / identidad,Imagen estática,Alfa real,Compartido,Original / fuente,RGBA
+assets/branding/icono_switch_up.png,512,512,,,Interfaz / identidad,Imagen estática,Alfa real,Compartido,Original / fuente,RGBA
+assets/branding/switch_up_icon.ico,256,256,,,Interfaz / identidad,Imagen estática,Sin transparencia alfa,Compartido,Original / fuente,RGBA
+assets/branding/switch_up_icon.png,256,256,,,Interfaz / identidad,Imagen estática,Sin transparencia alfa,Compartido,Original / fuente,RGBA
+assets/level_2/processed/component_battery.png,724,724,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/component_board.png,724,724,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/component_microchip.png,724,724,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/components.png,2172,724,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/air_vent.png,145,114,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/conduit_parts.png,490,130,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/cooling_fan.png,133,114,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/hanging_platform.png,188,102,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/ladder_short.png,100,165,,,Escalera,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/ladder_tall_left.png,112,322,,,Escalera,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/ladder_tall_right.png,108,322,,,Escalera,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/lamp_a.png,128,92,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/lamp_b.png,124,92,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/lift_platform.png,250,116,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/neon_lights.png,302,62,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/pipe_duct_elbows.png,640,135,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/pipe_duct_segments.png,936,72,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/pipe_verticals.png,360,389,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/platform_long.png,590,112,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/platform_medium.png,338,105,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/platform_short_a.png,106,96,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/platform_short_b.png,138,96,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/server_cabinet_a.png,112,248,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/server_cabinet_b.png,110,248,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/server_cabinet_c.png,111,248,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/server_cabinet_d.png,103,248,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/server_cabinets_and_fans.png,690,265,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/support_brace.png,275,145,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/support_column.png,104,146,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/support_frame.png,175,145,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/support_tower.png,138,149,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/vent_panels_windows_lights.png,455,270,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/ventilation_grille.png,145,114,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/warning_electrical_unit.png,106,247,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/window_double.png,197,116,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_parts/window_single.png,177,116,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/factory_sheet.png,1536,1024,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/level_2_panorama.png,2172,724,,,Escenario / panorama,Imagen estática,Sin transparencia alfa,Nivel 2,Procesado / recorte,RGB
+assets/level_2/processed/server_view1_frame1.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view1_frame2.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view1_frame3.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view1_frame4.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view1_frame5.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view1_frame6.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view1_frame7.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view1_frame8.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view2_frame1.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view2_frame2.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view2_frame3.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view2_frame4.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view2_frame5.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view2_frame6.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view2_frame7.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/server_view2_frame8.png,192,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/servers_sheet.png,1536,1024,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet.png,1536,1024,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r1_c1.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r1_c2.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r1_c3.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r1_c4.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r1_c5.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r1_c6.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r2_c1.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r2_c2.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r2_c3.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r2_c4.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r2_c5.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r2_c6.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r3_c1.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r3_c2.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r3_c3.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r3_c4.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r3_c5.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r3_c6.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r4_c1.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r4_c2.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r4_c3.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r4_c4.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r4_c5.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/spider_sheet_r4_c6.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/stairs_industrial.png,690,770,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/stairs_ladder.png,365,810,,,Escalera,Imagen estática,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/stairs_original_sheet.png,1672,941,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet.png,1536,1024,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r1_c1.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r1_c2.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r1_c3.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r1_c4.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r1_c5.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r1_c6.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r2_c1.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r2_c2.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r2_c3.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r2_c4.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r2_c5.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r2_c6.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r3_c1.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r3_c2.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r3_c3.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r3_c4.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r3_c5.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r3_c6.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r4_c1.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r4_c2.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r4_c3.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r4_c4.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r4_c5.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_2/processed/wasp_sheet_r4_c6.png,256,256,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 2,Procesado / recorte,RGBA
+assets/level_5/cafeteria_blackout_panorama.png,2172,724,,,Escenario / panorama,Imagen estática,Sin transparencia alfa,Nivel 5,Original / fuente,RGB
+assets/level_6/campus_energy_plaza.png,1774,887,,,Escenario / panorama,Imagen estática,Sin transparencia alfa,Nivel 6,Original / fuente,RGB
+assets/level_7_9/generated/Animaciones NEXUS.png,1983,793,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Original / fuente,RGBA
+assets/level_7_9/generated/Escenario Nivel 7.png,2172,724,,,Tileset / decoración,Imagen estática,Sin transparencia alfa,Niveles 7–9,Original / fuente,RGB
+assets/level_7_9/generated/Escenario Nivel 8.png,2172,724,,,Tileset / decoración,Imagen estática,Sin transparencia alfa,Niveles 7–9,Original / fuente,RGB
+assets/level_7_9/generated/Escenario Nivel 9.png,2172,724,,,Tileset / decoración,Imagen estática,Sin transparencia alfa,Niveles 7–9,Original / fuente,RGB
+assets/level_7_9/generated/Objetos Nivel Final.png,1536,1024,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Original / fuente,RGBA
+assets/level_7_9/generated/Peligros NEXUS.png,1774,887,,,Peligro,Imagen estática,Alfa real,Niveles 7–9,Original / fuente,RGBA
+assets/level_7_9/generated/Plataformas Nivel 7.png,2172,724,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Original / fuente,RGBA
+assets/level_7_9/generated/Plataformas Nivel 8.png,2172,724,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Original / fuente,RGBA
+assets/level_7_9/generated/Plataformas Nivel 9.png,2172,724,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Original / fuente,RGBA
+assets/level_7_9/generated/Villano NEXUS.png,1312,1199,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Original / fuente,RGBA
+assets/level_7_9/processed/Escenario Nivel 7.png,2172,724,,,Tileset / decoración,Imagen estática,Sin transparencia alfa,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/Escenario Nivel 8.png,2172,724,,,Tileset / decoración,Imagen estática,Sin transparencia alfa,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/Escenario Nivel 9.png,2172,724,,,Tileset / decoración,Imagen estática,Sin transparencia alfa,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/final_objects/access_credential.png,480,504,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/final_objects/code_shard.png,475,491,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/final_objects/generator_module.png,509,467,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/final_objects/reactor_cell.png,501,484,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/final_objects/repair_kit.png,495,443,,,Objeto / interacción,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/final_objects/shutdown_console.png,465,483,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/final_objects.png,768,512,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/activate.png,376,363,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/attack.png,397,380,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/defeated.png,397,310,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/hurt.png,396,397,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/idle.png,355,364,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/shield.png,396,382,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/vulnerable.png,395,372,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/walk_a.png,363,364,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/walk_b.png,380,370,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames/windup.png,389,375,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_frames.png,1280,512,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_hazards/electric_strike.png,438,435,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_hazards/energy_shield.png,431,402,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_hazards/floor_arc.png,444,443,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_hazards/guardian_projectile.png,414,424,,,Enemigo,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_hazards/laser_horizontal.png,444,432,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_hazards/pulse_orb.png,388,357,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_hazards/shockwave.png,436,340,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_hazards/warning_beacon.png,430,390,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/nexus_hazards.png,1024,512,,,Peligro,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/Plataformas Nivel 7.png,2172,636,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/Plataformas Nivel 8.png,2172,689,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/Plataformas Nivel 9.png,2172,642,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/action_0.png,187,141,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/action_1.png,188,142,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/action_2.png,170,142,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/action_3.png,193,137,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/action_4.png,194,136,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/action_5.png,193,131,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/action_6.png,193,128,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/attack_0.png,174,140,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/attack_1.png,177,143,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/attack_2.png,175,138,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/attack_3.png,168,134,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/attack_4.png,164,156,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/attack_5.png,193,153,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/attack_6.png,190,143,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/destroy_0.png,164,90,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/destroy_1.png,168,82,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/destroy_2.png,167,83,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/destroy_3.png,161,109,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/destroy_4.png,184,136,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/destroy_5.png,159,129,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/destroy_6.png,189,132,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/hurt_0.png,155,168,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/hurt_1.png,148,149,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/hurt_2.png,165,142,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/hurt_3.png,162,135,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/hurt_4.png,155,137,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/hurt_5.png,142,138,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/hurt_6.png,148,137,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/idle_0.png,162,153,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/idle_1.png,145,151,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/idle_2.png,151,152,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/idle_3.png,141,151,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/idle_4.png,157,150,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/idle_5.png,149,152,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/idle_6.png,154,152,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/move_0.png,155,137,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/move_1.png,153,139,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/move_2.png,143,135,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/move_3.png,151,143,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/move_4.png,157,146,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/move_5.png,148,144,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames/move_6.png,154,137,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/retro_pc_monster_frames.png,1792,1536,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/action_0.png,153,142,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/action_1.png,140,138,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/action_2.png,183,146,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/action_3.png,192,146,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/action_4.png,168,139,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/action_5.png,191,142,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/action_6.png,167,119,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/attack_0.png,168,143,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/attack_1.png,160,145,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/attack_2.png,139,142,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/attack_3.png,164,184,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/attack_4.png,157,182,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/attack_5.png,193,148,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/attack_6.png,192,183,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/destroy_0.png,177,103,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/destroy_1.png,189,132,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/destroy_2.png,162,102,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/destroy_3.png,178,127,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/destroy_4.png,193,115,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/destroy_5.png,171,137,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/destroy_6.png,182,131,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/hurt_0.png,157,165,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/hurt_1.png,145,144,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/hurt_2.png,141,153,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/hurt_3.png,149,159,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/hurt_4.png,171,141,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/hurt_5.png,151,124,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/hurt_6.png,132,106,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/idle_0.png,137,165,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/idle_1.png,134,160,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/idle_2.png,133,163,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/idle_3.png,133,160,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/idle_4.png,133,161,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/idle_5.png,131,157,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/idle_6.png,133,159,,,Tileset / decoración,Fotograma nombrado por estado,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/move_0.png,145,152,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/move_1.png,139,150,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/move_2.png,140,150,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/move_3.png,135,148,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/move_4.png,132,146,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/move_5.png,134,142,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames/move_6.png,140,143,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/trash_monster_frames.png,1792,1536,,,Tileset / decoración,Fotograma o recorte individual,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/level_7_9/processed/Villano NEXUS.png,1312,1199,,,Tileset / decoración,Imagen estática,Alfa real,Niveles 7–9,Procesado / recorte,RGBA
+assets/nivel3/antenas/antena_frontal_activada.png,592,443,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/antenas/antena_frontal_configurando.png,591,443,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/antenas/antena_frontal_desactivada.png,591,443,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/antenas/antena_perspectiva_activada.png,592,444,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/antenas/antena_perspectiva_configurando.png,591,444,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/antenas/antena_perspectiva_desactivada.png,591,444,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/antenas/antenas_sheet.png,1774,887,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/decoraciones/conducto_ventilacion.png,145,114,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/decoraciones/rejilla_ventilacion.png,145,114,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/decoraciones/ventilador.png,133,114,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_alerta_01.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_alerta_02.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_alerta_03.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_alerta_04.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_alerta_05.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_alerta_06.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_alerta_07.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_alerta_08.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_ataque_reservado_01.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_ataque_reservado_02.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_ataque_reservado_03.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_ataque_reservado_04.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_ataque_reservado_05.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_ataque_reservado_06.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_ataque_reservado_07.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_ataque_reservado_08.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_dano_reservado_01.png,192,170,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_dano_reservado_02.png,192,170,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_dano_reservado_03.png,192,170,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_dano_reservado_04.png,192,170,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_dano_reservado_05.png,192,170,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_dano_reservado_06.png,192,170,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_dano_reservado_07.png,192,170,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_dano_reservado_08.png,192,170,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_destruccion_reservada_01.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_destruccion_reservada_02.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_destruccion_reservada_03.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_destruccion_reservada_04.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_destruccion_reservada_05.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_destruccion_reservada_06.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_destruccion_reservada_07.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_destruccion_reservada_08.png,192,171,,,Enemigo,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/drone/dron_patrulla_01.png,192,170,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_patrulla_02.png,192,170,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_patrulla_03.png,192,170,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_patrulla_04.png,192,170,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_patrulla_05.png,192,170,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_patrulla_06.png,192,170,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_patrulla_07.png,192,170,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_patrulla_08.png,192,170,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_vuelo_estatico_01.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_vuelo_estatico_02.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_vuelo_estatico_03.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_vuelo_estatico_04.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_vuelo_estatico_05.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_vuelo_estatico_06.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_vuelo_estatico_07.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/dron_vuelo_estatico_08.png,192,171,,,Enemigo,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/drone/drone_sheet.png,1536,1024,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_alerta_01.png,192,146,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_alerta_02.png,192,146,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_alerta_03.png,192,146,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_alerta_04.png,192,146,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_alerta_05.png,192,146,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_ataque_reservado_01.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_ataque_reservado_02.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_ataque_reservado_03.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_ataque_reservado_04.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_ataque_reservado_05.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_ataque_reservado_06.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_caminar_01.png,192,147,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_caminar_02.png,192,147,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_caminar_03.png,192,147,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_caminar_04.png,192,147,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_caminar_05.png,192,147,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_caminar_06.png,192,147,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_caminar_07.png,192,147,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_caminar_08.png,192,147,,,Personaje,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_correr_01.png,192,146,,,Personaje,Fotograma nombrado por estado,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_correr_02.png,192,146,,,Personaje,Fotograma nombrado por estado,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_correr_03.png,192,146,,,Personaje,Fotograma nombrado por estado,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_correr_04.png,192,146,,,Personaje,Fotograma nombrado por estado,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_correr_05.png,192,146,,,Personaje,Fotograma nombrado por estado,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_correr_06.png,192,146,,,Personaje,Fotograma nombrado por estado,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_correr_07.png,192,146,,,Personaje,Fotograma nombrado por estado,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_correr_08.png,192,146,,,Personaje,Fotograma nombrado por estado,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_dano_reservado_01.png,192,147,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_dano_reservado_02.png,192,147,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_dano_reservado_03.png,192,147,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_dano_reservado_04.png,192,147,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_dano_reservado_05.png,192,147,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_destruccion_reservada_01.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_destruccion_reservada_02.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_destruccion_reservada_03.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_destruccion_reservada_04.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_destruccion_reservada_05.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_destruccion_reservada_06.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_reposo_01.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_reposo_02.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_reposo_03.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_reposo_04.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_reposo_05.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_reposo_06.png,192,146,,,Personaje,Fotograma o recorte individual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/enemigos/lobo_robotico/lobo_robotico_sheet.png,1536,1024,,,Personaje,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 3,Procesado / recorte,RGBA
+assets/nivel3/escaleras/escalera_industrial.png,690,770,,,Escalera,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/escaleras/escalera_vertical.png,112,322,,,Escalera,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/fondos/azotea_telecomunicaciones.png,1672,941,,,Escenario / panorama,Imagen estática,Sin transparencia alfa,Nivel 3,Original / fuente,RGB
+assets/nivel3/generadores/gabinete_industrial.png,112,248,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/generadores/panel_generador.png,106,247,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/objetos/bateria_fusible.png,724,724,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/originales/Azotea ciberpunk bajo la luna llena-1.png,1672,941,,,Escenario / panorama,Imagen estática,Sin transparencia alfa,Nivel 3,Original / fuente,RGB
+assets/nivel3/originales/Hoja de sprites de antenas satelitales retro-3.png,1774,887,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/originales/Hoja de sprites de dron futurista-4.png,1536,1024,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/originales/Sprite Sheet de Electricidad Industrial-6.png,1536,1024,,,Peligro,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/originales/Sprites de Animación_ Lobo Cibernético-5.png,1536,1024,,,Personaje,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/descargas_sheet.png,1536,1024,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_inferior_01.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_inferior_02.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_inferior_03.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_inferior_04.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_inferior_05.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_inferior_06.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_inferior_07.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_inferior_08.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_superior_01.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_superior_02.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_superior_03.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_superior_04.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_superior_05.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_superior_06.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_superior_07.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_horizontal_superior_08.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_vertical_01.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_vertical_02.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_vertical_03.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_vertical_04.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_vertical_05.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_vertical_06.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_vertical_07.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_barrera_vertical_08.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_plataforma_electrificada_01.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_plataforma_electrificada_02.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_plataforma_electrificada_03.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_plataforma_electrificada_04.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_plataforma_electrificada_05.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_plataforma_electrificada_06.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_plataforma_electrificada_07.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/peligros/electricidad/electricidad_plataforma_electrificada_08.png,192,256,,,Peligro,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/plataformas/pasarela_corta.png,338,105,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/plataformas/pasarela_metalica.png,590,112,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel3/plataformas/soporte_estructural.png,175,145,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 3,Original / fuente,RGBA
+assets/nivel4/componentes.png,2172,724,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/enemigos/robot_industrial.png,1374,1145,,,Enemigo,Imagen estática,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/fondo/fabrica_abandonada.png,2172,724,,,Escenario / panorama,Imagen estática,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/originales/Complejo industrial abandonado pixel art-1.png,2172,724,,,Escenario / panorama,Imagen estática,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/originales/Sprites de Peligros Industriales Pixel Art-4.png,1536,1024,,,Peligro,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/originales/Spritesheet de Fábrica Futurista-2.png,1536,1024,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/originales/Spritesheet de robot araña industrial-5.png,1374,1145,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/peligros/barrera_electrica.png,192,128,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/peligros/peligros_industriales.png,1536,1024,,,Peligro,Imagen estática,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/peligros/prensa_inactiva.png,192,170,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/peligros/ventilador_industrial.png,192,140,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/nivel4/plataformas_industriales.png,1536,1024,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 4,Original / fuente,RGBA
+assets/shared/interactable_props_atlas.png,1536,1024,,,Objeto / interacción,Imagen estática,Alfa real,Compartido,Original / fuente,RGBA
+assets/shared/ladder_itsx_vertical.png,190,759,,,Escalera,Imagen estática,Alfa real,Compartido,Original / fuente,RGBA
+assets/ui/startup/switch_up_splash.png,1672,941,,,Tileset / decoración,Imagen estática,Sin transparencia alfa,Compartido,Original / fuente,RGB
+nivel uno/Azotea ciberpunk bajo la luna llena-1.png,1672,941,,,Escenario / panorama,Imagen estática,Sin transparencia alfa,Nivel 1 / originales,Original / fuente,RGB
+nivel uno/Cables eléctricos pixelados sobre verde neón.png,1536,1024,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Complejo industrial abandonado pixel art-1.png,2172,724,,,Escenario / panorama,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Escaleras y escalera industrial pixel art.png,1672,941,,,Escalera,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Hoja de sprites de antenas satelitales retro-3.png,1774,887,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Hoja de sprites de avispa robótica-4.png,1536,1024,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Hoja de sprites de dron futurista-4.png,1536,1024,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Hoja de sprites de ingeniera pixel art.png,1774,887,,,Personaje,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Hoja de sprites de servidores pixel art-3.png,1536,1024,,,Objeto / interacción,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Hoja de sprites del lobo trabajador.png,1774,887,,,Personaje,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Hoja de sprites del monstruo basurero.png,1355,1160,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Hoja de sprites del monstruo PC retro.png,1355,1161,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Hoja de sprites del técnico pixel art.png,1774,887,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Iconos pixel art sobre fondo verde neón.png,2172,724,,,Interfaz / identidad,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Kit de azotea industrial futurista en pixel art-2.png,1536,1024,,,Escenario / panorama,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Kit de niveles industriales pixel art-3.png,1536,1024,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Kit de Taller en Pixel Art.png,1774,887,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Laboratorio de servidores industrial neón-1.png,2172,724,,,Escenario / panorama,Imagen estática,Sin transparencia alfa,Nivel 1 / originales,Original / fuente,RGB
+nivel uno/Laboratorio tecnológico ITSX en pixel art.png,2172,724,,,Escenario / panorama,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Laboratorio tecnológico pixelado.png,2079,756,,,Escenario / panorama,Imagen estática,Sin transparencia alfa,Nivel 1 / originales,Original / fuente,RGB
+nivel uno/Mapa pixelado del campus ITSX.png,1536,1024,,,Escenario / panorama,Imagen estática,Sin transparencia alfa,Nivel 1 / originales,Original / fuente,RGB
+"nivel uno/Microchip, batería y placa pixel art-6.png",2172,724,,,Objeto / interacción,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+"nivel uno/Peligros pixel art_ electricidad, púas y dron.png",1774,887,,,Enemigo,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Plataformas industriales en pixel art.png,1672,941,,,Tileset / decoración,Imagen estática,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Sprite de multímetro monstruoso.png,1355,1161,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Sprite Sheet de Electricidad Industrial-6.png,1536,1024,,,Peligro,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Sprites de Animación_ Lobo Cibernético-5.png,1536,1024,,,Personaje,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Sprites de Peligros Industriales Pixel Art-4.png,1536,1024,,,Peligro,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Sprites de Tecnología Industrial Sci‑Fi-2.png,1374,1145,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Spritesheet de Araña Robótica Pixel Art-5.png,1536,1024,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Spritesheet de Fábrica Futurista-2.png,1536,1024,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Spritesheet de robot araña industrial-5.png,1374,1145,,,Enemigo,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Spritesheet sci‑fi industrial pixel art-6.png,1774,887,,,Tileset / decoración,Hoja de sprites; límites y secuencia requieren revisión visual,Alfa real,Nivel 1 / originales,Original / fuente,RGBA
+nivel uno/Techo industrial con luces y ductos.png,2137,736,,,Tileset / decoración,Imagen estática,Sin transparencia alfa,Nivel 1 / originales,Original / fuente,RGB

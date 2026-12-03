@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bmw1u8ymsfisg"
+
+[deps]
+
+files=["res://docs/INVENTARIO_RECURSOS.ancho.translation", "res://docs/INVENTARIO_RECURSOS.alto.translation", "res://docs/INVENTARIO_RECURSOS.sample.translation", "res://docs/INVENTARIO_RECURSOS.duracion.translation", "res://docs/INVENTARIO_RECURSOS.tipo.translation", "res://docs/INVENTARIO_RECURSOS.animacion.translation", "res://docs/INVENTARIO_RECURSOS.transparencia.translation", "res://docs/INVENTARIO_RECURSOS.uso.translation", "res://docs/INVENTARIO_RECURSOS.procesamiento.translation", "res://docs/INVENTARIO_RECURSOS.modo.translation"]
+
+source_file="res://docs/INVENTARIO_RECURSOS.csv"
+dest_files=["res://docs/INVENTARIO_RECURSOS.ancho.translation", "res://docs/INVENTARIO_RECURSOS.alto.translation", "res://docs/INVENTARIO_RECURSOS.sample.translation", "res://docs/INVENTARIO_RECURSOS.duracion.translation", "res://docs/INVENTARIO_RECURSOS.tipo.translation", "res://docs/INVENTARIO_RECURSOS.animacion.translation", "res://docs/INVENTARIO_RECURSOS.transparencia.translation", "res://docs/INVENTARIO_RECURSOS.uso.translation", "res://docs/INVENTARIO_RECURSOS.procesamiento.translation", "res://docs/INVENTARIO_RECURSOS.modo.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
